@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales locales
+.venv/
+venv/
+ENV/
+
+# Archivos de datos locales (¡No subir los Parquet ni Excels a Git!)
+storage/*
+!storage/.gitkeep
+*.parquet
+*.xlsx
+*.csv
+
+# Base de datos local de pruebas
+*.db
+*.sqlite
+
+# Variables de entorno con contraseñas
+.env
